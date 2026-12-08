@@ -1,6 +1,6 @@
 <img src="assets/header.svg" width="100%" alt="0mr.ix">
 
-Hey, I'm 0mr.ix. I've been writing software for six years, mostly full-stack web, browser extensions and lately iOS. The other half of what I do is security and keeping systems running: I've administered production servers and databases, done security assessments on live payment apps, and handled the data side (migrations, reporting, fixing records). On my own time I like building things where the security part is the actual product, like a password manager or a Wi-Fi checker, and I've been working through ethical hacking and pentesting courses alongside.
+I've been writing software for six years, mostly full-stack web, browser extensions and lately iOS. The other half of what I do is security and keeping systems running: I've administered production servers and databases, done security assessments on live payment apps, and handled the data side (migrations, reporting, fixing records). On my own time I like building things where the security part is the actual product, like a password manager or a Wi-Fi checker, and I've been working through ethical hacking and pentesting courses alongside.
 
 Right now I'm working on Road Intelligence and looking for a role that mixes development and security (security-focused dev, infosec analyst, SOC).
 
