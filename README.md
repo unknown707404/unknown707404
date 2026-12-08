@@ -122,16 +122,13 @@ Other things I've built: a WiFi security checker in Python with Scapy and Nmap (
 
 What I've actually used in projects: AES-GCM-256, PBKDF2-SHA256, TOTP (RFC 6238), JWT and session tokens, bcrypt, rate limiting, CORS, defending against XSS / CSRF / SQL injection, Firestore rules and Postgres row-level security, strict CSP in extensions. On the network side: Scapy and Nmap for wireless auditing, and Docker container security.
 
-Courses I've finished:
+What I've trained in:
 
-- Offensive Hacking Unfolded: Become a Pro Pentester (Coursera)
-- Learn Ethical Hacking From Scratch (Udemy)
-- The Beginner's Guide to Practical Cyber Hacking Skills (Udemy)
-- Hacking and Securing Docker Containers v2.0 (Udemy)
-- Introduction to Computers, Operating Systems and Security (Coursera)
-- Cybersecurity Awareness: Cybersecurity Terminology (LinkedIn Learning)
-- Advanced SQL Guide (Udemy)
-- Parallel Programming in Java (Coursera)
+- Penetration testing end to end: recon, scanning, exploitation, post-exploitation and reporting
+- Ethical hacking of networks, web apps and client machines, and how to defend against each attack
+- Attacking and hardening Docker containers
+- Operating system and computer security fundamentals
+- Advanced SQL, and parallel programming in Java
 
 ## Stack
 
