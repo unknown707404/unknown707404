@@ -1,8 +1,12 @@
 <img src="assets/header.svg" width="100%" alt="0mr.ix">
 
-Security is what I care about most. I've done PCI DSS assessments and code reviews on live payment apps, fixed what I found in production, and run the servers and databases behind them. I also build security tools of my own, like a zero-knowledge password manager and a Wi-Fi security checker.
+I started out building software. Then I got curious about how it breaks, and that turned into the job.
 
-Six years of writing software behind that, and looking for a security role (infosec analyst, SOC, security-focused dev).
+Now I do both sides. I review code on live payment systems against PCI DSS, fix what I find in production, and keep the servers and databases underneath running. When one of them fell over three times in a row, I chased it down to a VM memory setting nobody had looked at.
+
+For fun I build my own security tools: a zero-knowledge password manager, a Wi-Fi security checker. Building the defence is the fastest way I know to understand the attack.
+
+Six years in. Open to security roles: AppSec, infosec analyst, SOC.
 
 ## Admin, data and security work
 
