@@ -1,6 +1,8 @@
-<img src="assets/header.svg" width="100%" alt="0mr.ix">
+<img src="assets/header.svg" width="100%" alt="Terminal: whoami 0mr.ix. Focus: appsec, PCI DSS code review, servers and databases.">
 
 Security-focused developer. I assess and fix live payment systems, run the servers and databases behind them, and build my own security tools. Six years in, open to AppSec, infosec and SOC roles.
+
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## Admin, data and security work
 
@@ -12,6 +14,8 @@ In 2026 I spent a six-month placement in the IT department of a multi-campus col
 - Took part in the quarterly PCI DSS v4.0.1 assessment. Manual code review of four ColdFusion apps, tracing untrusted input to the database, with CVSS and CWE on every finding.
 - Did a full white-box review of the payment app (18 source files), wrote the findings register and the fix plan, then fixed things in production: removed debug hooks that exposed merchant keys, hardened the error handler, secured session cookies, stopped log injection.
 - Built a tool that pulls marks from the system's API and fills the official outcome-attainment Excel workbooks automatically, one per subject. It used to be done by hand. Python first, then rebuilt in ColdFusion with a login, run history and scheduling.
+
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## Projects
 
@@ -118,6 +122,8 @@ Dashboard for checking how secure a home Wi-Fi network is, with advice on what t
 
 Other things I've built: a WiFi security checker in Python with Scapy and Nmap (finds open/WEP networks, weak WPA setups, default router logins, possible rogue APs), a lost & found platform with JWT + bcrypt auth and AI matching in four languages, BookIt AI (YOLO + EasyOCR for pulling text out of scans), an Instagram follow reminder extension, and a couple of C++ and Java systems from when I started.
 
+<img src="assets/divider.svg" width="100%" alt="">
+
 ## By year
 
 | | |
@@ -126,6 +132,8 @@ Other things I've built: a WiFi security checker in Python with Scapy and Nmap (
 | 2025 | WiFi Security Checker, Lost & Found Platform, WiFi Guardian |
 | 2024 | Islamic Tasbeeh Reminder, BookIt AI |
 | 2023 | Majestic Cinema (C++), Slice City (Java) |
+
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## Security
 
@@ -139,6 +147,8 @@ What I've trained in:
 - Operating system and computer security fundamentals
 - Advanced SQL, and parallel programming in Java
 
+<img src="assets/divider.svg" width="100%" alt="">
+
 ## Stack
 
 Languages: Python, TypeScript, JavaScript, Swift, Dart, C++, Java<br>
@@ -151,6 +161,8 @@ Other: Docker, Git, Bash, Puppeteer, OpenCV, YOLO
 <img src="assets/languages.svg" width="380" alt="languages in my public repos">
 
 BSc Computer Science (Hons). I speak Arabic, English and some Malay.
+
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## Contact
 

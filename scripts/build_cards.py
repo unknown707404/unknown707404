@@ -18,7 +18,7 @@ LOGIN = ARGS[0] if ARGS else os.environ.get("GITHUB_REPOSITORY_OWNER", "unknown7
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
 OUT = Path(__file__).resolve().parent.parent / "assets"
 
-BG, BORDER, TEXT, MUTED, ACCENT = "#0d1117", "#30363d", "#e6edf3", "#8b949e", "#58a6ff"
+BG, BORDER, TEXT, MUTED, ACCENT = "#070b10", "#1f3a2c", "#e6edf3", "#8b949e", "#39ff88"
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace"
 LANG_COLORS = {
