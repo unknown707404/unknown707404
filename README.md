@@ -6,15 +6,23 @@
 
 <br>
 
-I'm a software developer with six years of experience, working across the stack: browser extensions, web applications, mobile apps and the API backends behind them. I build products end to end on my own, from architecture and interface through to packaging and store submission.
+I'm a software developer with six years of experience and a security-first approach to engineering. I work across the stack: browser extensions, web applications, mobile apps and the API backends behind them, and I build products end to end on my own, from architecture through to packaging and store submission.
 
-My public work here is plain, dependency-free JavaScript that ships to both Chromium and Firefox from a single codebase. Other projects use TypeScript and React, Flutter, and Python with FastAPI.
+Security runs through the work here: network-level request filtering, on-device encryption, database access rules, least-privilege permissions and strict content security policies.
 
 <br>
 
 ## What I do
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+**Security engineering**<br>
+Network-layer request filtering, client-side encryption with keys held in device secure storage, row-level and document-level access rules, least-privilege extension permissions, strict content security policies with no remote code, and safety screening in front of LLM features.
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -45,63 +53,147 @@ Python with FastAPI and Pydantic, tested with pytest. LLM features built on the 
 </tr>
 </table>
 
+## Security in practice
+
+| Area | What I built | Project |
+| --- | --- | --- |
+| **Network filtering** | Declarative request-blocking rules that stop traffic before it leaves the browser, backed by DOM-level cleanup | Anghami Ad Blocker |
+| **Encryption at rest** | Journal entries encrypted on the device with AES-256; the key stays in platform secure storage and the database only receives ciphertext and IV | MindTrack |
+| **Access control** | Firestore rules that keep user data owner-only and reserve moderation actions for moderators; Postgres row-level security on every user table | MindTrack, WiFi Guardian |
+| **Hardened extensions** | Manifest V3, `script-src 'self'` content security policy, no remote code, and host permissions limited to the APIs each feature needs | Islamic Tasbeeh Reminder, Translator AI |
+| **Isolation** | In-page UI rendered inside a Shadow DOM, and page-world scripts kept to the minimum that must run there | Translator AI, Anghami Ad Blocker |
+| **AI safety** | Crisis keyword screening on device and server before any model call, with a test that keeps both lists identical | MindTrack |
+| **Network security tooling** | Prototype dashboard for assessing home Wi-Fi risk, devices and channel congestion | WiFi Guardian |
+
 ## Featured projects
+
+Most recent first. Private repositories are available to walk through on request.
 
 <table>
 <tr>
-<td width="62%" valign="top">
+<td width="58%" valign="top">
 
-### [Islamic Tasbeeh Reminder](https://github.com/unknown707404/Islamic-tasbeh-reminder)
+### Translator AI
 
-A cross-browser extension for dhikr reminders with Arabic audio, location-aware prayer times with azan, daily Azkar, and Jumu'ah and Ramadan reminders.
+![Private](https://img.shields.io/badge/private-161b22?style=flat-square&logo=github&logoColor=8b949e) ![November 2026](https://img.shields.io/badge/November_2026-161b22?style=flat-square)
 
-- One source tree packaged for the Chrome Web Store and Firefox Add-ons
-- A compatibility shim that presents Firefox's promise-based `browser.*` API as dual-mode `chrome.*`
-- Audio played through an offscreen document on Chromium, where the service worker has no DOM
-- Official JAKIM zone times for Malaysia and the Aladhan API elsewhere, cached for offline use
-- An animated background in raw WebGL, with no 3D library
+Browser extension that translates any selected text in place, with dialect-aware speech, in more than 100 languages.
 
-`JavaScript` `Manifest V3` `WebGL` `Bash`
+- Multiple translation providers with automatic fallback
+- In-page popup isolated in a Shadow DOM so host pages cannot break or read its layout
+- IndexedDB cache with expiry, history and pinned translations
+- No analytics or telemetry; text only goes to the provider the user chose
+
+`JavaScript` `Manifest V3` `IndexedDB` `Shadow DOM` `Web Speech`
 
 </td>
-<td width="38%" align="center" valign="middle">
+<td width="42%" align="center" valign="middle">
 
-<a href="https://github.com/unknown707404/Islamic-tasbeh-reminder"><img src="https://raw.githubusercontent.com/unknown707404/Islamic-tasbeh-reminder/main/docs/popup-dhikr.png" width="250" alt="Islamic Tasbeeh Reminder popup"></a>
+<img src="assets/translator-ai.png" width="330" alt="Translator AI">
 
 </td>
 </tr>
 <tr>
-<td width="62%" valign="top">
+<td width="58%" valign="top">
+
+### MindTrack
+
+![Private](https://img.shields.io/badge/private-161b22?style=flat-square&logo=github&logoColor=8b949e) ![November 2026](https://img.shields.io/badge/November_2026-161b22?style=flat-square)
+
+Student wellness app with check-ins, an encrypted journal, habits, a moderated community and a supportive chat.
+
+- Journal encrypted on the device with AES-256 before it reaches the database
+- Firestore security rules for owner-only data and moderator-only actions
+- Crisis messages are escalated before any model is called, and never sent to it
+- Gemini model fallback, pytest and Flutter test suites, English and Malay
+
+`Flutter` `Dart` `Firebase` `Python` `FastAPI` `Gemini API`
+
+</td>
+<td width="42%" align="center" valign="middle">
+
+<img src="assets/mindtrack.svg" width="330" alt="MindTrack">
+
+</td>
+</tr>
+<tr>
+<td width="58%" valign="top">
+
+### [Islamic Tasbeeh Reminder](https://github.com/unknown707404/Islamic-tasbeh-reminder)
+
+![Public](https://img.shields.io/badge/public-161b22?style=flat-square&logo=github&logoColor=3fb950) ![September 2026](https://img.shields.io/badge/September_2026-161b22?style=flat-square)
+
+Cross-browser extension for dhikr reminders with Arabic audio, location-aware prayer times with azan, daily Azkar, and Jumu'ah and Ramadan reminders.
+
+- One source tree packaged for the Chrome Web Store and Firefox Add-ons
+- A compatibility shim that presents Firefox's promise-based `browser.*` API as dual-mode `chrome.*`
+- Audio played through an offscreen document on Chromium, where the service worker has no DOM
+- Strict content security policy and an animated background in raw WebGL
+
+`JavaScript` `Manifest V3` `WebGL` `Bash`
+
+</td>
+<td width="42%" align="center" valign="middle">
+
+<a href="https://github.com/unknown707404/Islamic-tasbeh-reminder"><img src="https://raw.githubusercontent.com/unknown707404/Islamic-tasbeh-reminder/main/docs/popup-dhikr.png" width="240" alt="Islamic Tasbeeh Reminder"></a>
+
+</td>
+</tr>
+<tr>
+<td width="58%" valign="top">
 
 ### [Anghami Ad Blocker](https://github.com/unknown707404/anghami-ad-blocker)
 
-A single-site ad blocker for a music streaming web player that works in three layers: network rules, pre-paint CSS, and DOM cleanup.
+![Public](https://img.shields.io/badge/public-161b22?style=flat-square&logo=github&logoColor=3fb950) ![April 2026](https://img.shields.io/badge/April_2026-161b22?style=flat-square)
 
-- Static declarativeNetRequest rules block ad requests before they are sent
-- Ads are dismissed through the player's own controls so that playback never stalls
+Single-site content blocker for a music streaming web player that works in three layers: network rules, pre-paint CSS and DOM cleanup.
+
+- Static declarativeNetRequest rules block requests before they are sent
+- Ads are dismissed through the player's own controls so playback never stalls
 - A page-world patch reports unsupported codecs so the player falls back to a stream Firefox on Linux can decode
 - One manifest for Chromium and Firefox, no build step, no dependencies
 
 `JavaScript` `Manifest V3` `declarativeNetRequest`
 
 </td>
-<td width="38%" align="center" valign="middle">
+<td width="42%" align="center" valign="middle">
 
-<a href="https://github.com/unknown707404/anghami-ad-blocker"><img src="https://raw.githubusercontent.com/unknown707404/anghami-ad-blocker/main/docs/popup.png" width="230" alt="Anghami Ad Blocker popup"></a>
+<a href="https://github.com/unknown707404/anghami-ad-blocker"><img src="https://raw.githubusercontent.com/unknown707404/anghami-ad-blocker/main/docs/popup.png" width="220" alt="Anghami Ad Blocker"></a>
+
+</td>
+</tr>
+<tr>
+<td width="58%" valign="top">
+
+### WiFi Guardian
+
+![Private](https://img.shields.io/badge/private-161b22?style=flat-square&logo=github&logoColor=8b949e) ![December 2025](https://img.shields.io/badge/December_2025-161b22?style=flat-square)
+
+Prototype of an installable dashboard for reviewing home Wi-Fi security, with AI-written insights and step-by-step fix plans.
+
+- Risk scoring, scan history and per-scan reports
+- Device inventory with remediation steps, and channel congestion analysis
+- Postgres row-level security on every user table
+- Scan input is simulated in this prototype
+
+`TypeScript` `React` `Vite` `Tailwind CSS` `Supabase` `Capacitor`
+
+</td>
+<td width="42%" align="center" valign="middle">
+
+<img src="assets/wifi-guardian.png" width="330" alt="WiFi Guardian">
 
 </td>
 </tr>
 </table>
 
-### Also built
+## Project timeline
 
-These repositories are private. I'm glad to walk through them on request.
-
-| Project | What it is | Stack |
+| Year | Project | Type |
 | --- | --- | --- |
-| **Translator AI** | Browser extension for instant selection translation with dialect-aware speech, multi-provider fallback, history and an offline cache. | JavaScript, Manifest V3, IndexedDB, Shadow DOM, Web Speech |
-| **MindTrack** | Wellness app with check-ins, journaling, habits and a supportive chat, backed by an API that escalates crisis messages before any model is called. English and Malay. | Flutter, Dart, Firebase, Python, FastAPI, Gemini API, pytest |
-| **WiFi Guardian** | Prototype of an installable dashboard for reviewing home Wi-Fi security, with AI-written insights and fix plans. | TypeScript, React, Vite, Tailwind CSS, Supabase, Capacitor |
+| **2026** | **Translator AI** – November<br>**MindTrack** – November<br>**Islamic Tasbeeh Reminder** – September, v1.6.0<br>**Anghami Ad Blocker** – April, updated to v1.2.3 in September | Browser extension<br>Mobile app and API<br>Browser extension<br>Browser extension |
+| **2025** | **WiFi Guardian** – December | Web app, PWA |
+| **2023 – 2024** | Joined GitHub in December 2023. Work from this period is not hosted on this account. | |
 
 ## Technology
 
