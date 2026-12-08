@@ -1,8 +1,19 @@
 <img src="assets/header.svg" width="100%" alt="0mr.ix">
 
-Hey, I'm 0mr.ix. I've been writing software for six years, mostly full-stack web, browser extensions and lately iOS. The other half of what I do is security: I like building things where the security part is the actual product, like a password manager or a Wi-Fi checker, and I've been working through ethical hacking and pentesting courses alongside.
+Hey, I'm 0mr.ix. I've been writing software for six years, mostly full-stack web, browser extensions and lately iOS. The other half of what I do is security and keeping systems running: I've administered production servers and databases, done security assessments on live payment apps, and handled the data side (migrations, reporting, fixing records). On my own time I like building things where the security part is the actual product, like a password manager or a Wi-Fi checker, and I've been working through ethical hacking and pentesting courses alongside.
 
 Right now I'm working on Road Intelligence and looking for a role that mixes development and security (security-focused dev, infosec analyst, SOC).
+
+## Admin, data and security work
+
+In 2026 I spent a six-month placement in the IT department of a multi-campus college, with admin access to the production systems. What I did there:
+
+- Ran the Linux servers behind the student management system and fixed production outages. One was Tomcat running out of file descriptors, one was a hung HTTPS connector, and one kept coming back until I traced it to the VM's dynamic memory starving the Java heap.
+- Looked after the live MySQL database: 30+ record correction cases, always backup first, change, verify, then a written report with a rollback step.
+- Moved the databases of all five campuses (about 350 GB) into one source for the new system: export, transform, consolidate, import, reconcile, hand over.
+- Took part in the quarterly PCI DSS v4.0.1 assessment. Manual code review of four ColdFusion apps, tracing untrusted input to the database, with CVSS and CWE on every finding.
+- Did a full white-box review of the payment app (18 source files), wrote the findings register and the fix plan, then fixed things in production: removed debug hooks that exposed merchant keys, hardened the error handler, secured session cookies, stopped log injection.
+- Built a tool that pulls marks from the system's API and fills the official outcome-attainment Excel workbooks automatically, one per subject. It used to be done by hand. Python first, then rebuilt in ColdFusion with a login, run history and scheduling.
 
 ## Projects
 
@@ -120,7 +131,7 @@ Other things I've built: a WiFi security checker in Python with Scapy and Nmap (
 
 ## Security
 
-What I've actually used in projects: AES-GCM-256, PBKDF2-SHA256, TOTP (RFC 6238), JWT and session tokens, bcrypt, rate limiting, CORS, defending against XSS / CSRF / SQL injection, Firestore rules and Postgres row-level security, strict CSP in extensions. On the network side: Scapy and Nmap for wireless auditing, and Docker container security.
+What I've actually used in projects: AES-GCM-256, PBKDF2-SHA256, TOTP (RFC 6238), JWT and session tokens, bcrypt, rate limiting, CORS, defending against XSS / CSRF / SQL injection, Firestore rules and Postgres row-level security, strict CSP in extensions. From the assessment work: PCI DSS v4.0.1, secure code review, CVSS and CWE. On the network side: Scapy and Nmap for wireless auditing, and Docker container security.
 
 What I've trained in:
 
@@ -136,6 +147,7 @@ Languages: Python, TypeScript, JavaScript, Swift, Dart, C++, Java<br>
 Web: React, Angular, Node/Express, FastAPI, Tailwind<br>
 Mobile: SwiftUI, Flutter<br>
 Data: PostgreSQL/PostGIS, MySQL, SQLite, Firebase, Supabase<br>
+Admin and data: Linux servers, Tomcat, MySQL administration, backups and restores, data migration, Excel reporting automation, ColdFusion/Lucee<br>
 Other: Docker, Git, Bash, Puppeteer, OpenCV, YOLO
 
 <img src="assets/languages.svg" width="380" alt="languages in my public repos">
