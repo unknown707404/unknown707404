@@ -132,7 +132,6 @@ Next up. Not released yet, repos coming as each one is ready.
 | --- | --- |
 | `headscan` | Check a site's security headers, cookies and TLS setup, and grade what's missing |
 | `logsentry` | Read auth and web server logs, flag brute force and injection attempts, tag them with MITRE ATT&CK techniques |
-| `cfml-audit` | Static security checks for ColdFusion code, the kind of review I did by hand for PCI DSS |
 | `portmap` | Nmap wrapper that turns a scan into a readable report with risky services called out |
 | `phishcheck` | Pull apart a suspicious email: SPF, DKIM, DMARC, sender mismatch, link targets |
 | `hashaudit` | Find weak, reused and breached passwords in a hash dump, for authorised audits |
