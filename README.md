@@ -80,7 +80,7 @@ Most recent first. Private repositories are available to walk through on request
 Browser extension that translates any selected text in place, with dialect-aware speech, in more than 100 languages.
 
 - Multiple translation providers with automatic fallback
-- In-page popup isolated in a Shadow DOM so host pages cannot break or read its layout
+- In-page popup isolated in a Shadow DOM so host-page styles cannot break it
 - IndexedDB cache with expiry, history and pinned translations
 - No analytics or telemetry; text only goes to the provider the user chose
 
@@ -240,7 +240,7 @@ Prototype of an installable dashboard for reviewing home Wi-Fi security, with AI
 
 ## How I work
 
-- **Ship the whole thing.** Each project here is complete: interface, background logic, packaging and store-ready builds.
+- **Ship the whole thing.** The extensions here are complete products: interface, background logic, packaging and store-ready builds.
 - **Fewer moving parts.** I reach for the platform first. Both public extensions run with no framework, no bundler and no runtime dependencies.
 - **Cross-browser by design.** One source tree, with differences isolated in a thin compatibility layer and per-browser manifests.
 - **Privacy as a default.** No analytics and no tracking. Data stays in local storage unless a feature needs a network call.
