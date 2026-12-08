@@ -101,7 +101,7 @@ These repositories are private. I'm glad to walk through them on request.
 | --- | --- | --- |
 | **Translator AI** | Browser extension for instant selection translation with dialect-aware speech, multi-provider fallback, history and an offline cache. | JavaScript, Manifest V3, IndexedDB, Shadow DOM, Web Speech |
 | **MindTrack** | Wellness app with check-ins, journaling, habits and a supportive chat, backed by an API that escalates crisis messages before any model is called. English and Malay. | Flutter, Dart, Firebase, Python, FastAPI, Gemini API, pytest |
-| **WiFi Guardian** | Installable dashboard for reviewing home Wi-Fi security, with device, channel and scan insights. | TypeScript, React, Vite, Tailwind CSS, Supabase, Capacitor |
+| **WiFi Guardian** | Prototype of an installable dashboard for reviewing home Wi-Fi security, with AI-written insights and fix plans. | TypeScript, React, Vite, Tailwind CSS, Supabase, Capacitor |
 
 ## Technology
 
