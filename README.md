@@ -1,12 +1,6 @@
 <img src="assets/header.svg" width="100%" alt="0mr.ix">
 
-I started out building software. Then I got curious about how it breaks, and that turned into the job.
-
-Now I do both sides. I review code on live payment systems against PCI DSS, fix what I find in production, and keep the servers and databases underneath running. When one of them fell over three times in a row, I chased it down to a VM memory setting nobody had looked at.
-
-For fun I build my own security tools: a zero-knowledge password manager, a Wi-Fi security checker. Building the defence is the fastest way I know to understand the attack.
-
-Six years in. Open to security roles: AppSec, infosec analyst, SOC.
+Security-focused developer. I assess and fix live payment systems, run the servers and databases behind them, and build my own security tools. Six years in, open to AppSec, infosec and SOC roles.
 
 ## Admin, data and security work
 
