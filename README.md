@@ -6,7 +6,7 @@
 
 <br>
 
-I'm a software developer with six years of experience and a security-first approach to engineering. I work across the stack: browser extensions, web applications, mobile apps and the API backends behind them, and I build products end to end on my own, from architecture through to packaging and store submission.
+I'm a software developer with six years of experience and a security-first approach to engineering. I work across the stack: native iOS apps, browser extensions, web applications and the API backends behind them, and I build products end to end on my own, from architecture through to packaging and store submission.
 
 Security runs through the work here: network-level request filtering, on-device encryption, database access rules, least-privilege permissions and strict content security policies.
 
@@ -41,13 +41,13 @@ JavaScript and TypeScript, React, Vite, Tailwind CSS, component systems, install
 <td width="50%" valign="top">
 
 **Mobile**<br>
-Flutter and Dart with Firebase Authentication and Firestore, local notifications, secure storage and localisation. Capacitor for shipping web apps to iOS and Android.
+Native iOS in Swift and SwiftUI with SwiftData, AVFoundation, ActivityKit and MapLibre. Flutter and Dart with Firebase Authentication and Firestore, local notifications, secure storage and localisation. Capacitor for shipping web apps to iOS and Android.
 
 </td>
 <td width="50%" valign="top">
 
 **Back end and AI integration**<br>
-Python with FastAPI and Pydantic, tested with pytest. LLM features built on the Gemini and OpenAI APIs, with model fallback and safety checks that run before any model call.
+Python with FastAPI, SQLAlchemy and PostgreSQL/PostGIS, migrations with Alembic, containerised with Docker, tested with pytest. LLM features built on the Gemini and OpenAI APIs, with model fallback and safety checks that run before any model call.
 
 </td>
 </tr>
@@ -60,6 +60,7 @@ Python with FastAPI and Pydantic, tested with pytest. LLM features built on the 
 | **Network filtering** | Declarative request-blocking rules that stop traffic before it leaves the browser, backed by DOM-level cleanup | Anghami Ad Blocker |
 | **Encryption at rest** | Journal entries encrypted on the device with AES-256; the key stays in platform secure storage and the database only receives ciphertext and IV | MindTrack |
 | **Access control** | Firestore rules that keep user data owner-only and reserve moderation actions for moderators; Postgres row-level security on every user table | MindTrack, WiFi Guardian |
+| **API security** | Token authentication, rate limiting, secrets only from environment variables, and no location history stored; upstream keys stay on the server behind a proxy | Road Intelligence |
 | **Hardened extensions** | Manifest V3, `script-src 'self'` content security policy, no remote code, and host permissions limited to the APIs each feature needs | Islamic Tasbeeh Reminder, Translator AI |
 | **Isolation** | In-page UI rendered inside a Shadow DOM, and page-world scripts kept to the minimum that must run there | Translator AI, Anghami Ad Blocker |
 | **AI safety** | Crisis keyword screening on device and server before any model call, with a test that keeps both lists identical | MindTrack |
@@ -70,6 +71,52 @@ Python with FastAPI and Pydantic, tested with pytest. LLM features built on the 
 Most recent first. Private repositories are available to walk through on request.
 
 <table>
+<tr>
+<td width="58%" valign="top">
+
+### Road Intelligence
+
+![Private](https://img.shields.io/badge/private-161b22?style=flat-square&logo=github&logoColor=8b949e) ![December 2026](https://img.shields.io/badge/December_2026-161b22?style=flat-square)
+
+iPhone navigation app for Malaysia and Egypt, with its own navigation core and a FastAPI and PostGIS backend.
+
+- Pure-Swift navigation core: location validation, map matching, routing, lane guidance and a GPS simulator, covered by more than 150 unit tests
+- Stress-tested in simulation from 0 to 480 km/h, including tunnels, GPS spikes and out-of-order fixes
+- Speed-camera and toll alerts, offline map areas, and saved routes that work without a connection
+- Backend with token authentication, rate limiting, provenance on every data item, and no stored location history; more than 200 tests
+
+`Swift` `SwiftUI` `MapLibre` `Python` `FastAPI` `PostGIS` `Docker`
+
+</td>
+<td width="42%" align="center" valign="middle">
+
+<img src="assets/road-intelligence.png" width="330" alt="Road Intelligence">
+
+</td>
+</tr>
+<tr>
+<td width="58%" valign="top">
+
+### MSC OFF
+
+![Private](https://img.shields.io/badge/private-161b22?style=flat-square&logo=github&logoColor=8b949e) ![December 2026](https://img.shields.io/badge/December_2026-161b22?style=flat-square)
+
+Offline music player for iPhone with song recognition, synced lyrics and system-wide playback controls.
+
+- Library, playlists and downloads persisted with SwiftData
+- Song recognition from the microphone, answered in about four seconds for a clear song
+- Lyrics page that follows the track, with support for your own lyrics
+- Lock-screen and Control Center controls, Live Activities and an App Intent for recognition
+
+`Swift` `SwiftUI` `SwiftData` `AVFoundation` `ActivityKit` `App Intents` `WidgetKit`
+
+</td>
+<td width="42%" align="center" valign="middle">
+
+<img src="assets/msc-off.png" width="330" alt="MSC OFF">
+
+</td>
+</tr>
 <tr>
 <td width="58%" valign="top">
 
@@ -191,7 +238,7 @@ Prototype of an installable dashboard for reviewing home Wi-Fi security, with AI
 
 | Year | Project | Type |
 | --- | --- | --- |
-| **2026** | **Translator AI** – November<br>**MindTrack** – November<br>**Islamic Tasbeeh Reminder** – September, v1.6.0<br>**Anghami Ad Blocker** – April, updated to v1.2.3 in September | Browser extension<br>Mobile app and API<br>Browser extension<br>Browser extension |
+| **2026** | **Road Intelligence** – December<br>**MSC OFF** – November to December<br>**Translator AI** – November<br>**MindTrack** – November<br>**Islamic Tasbeeh Reminder** – September, v1.6.0<br>**Anghami Ad Blocker** – April, updated to v1.2.3 in September | iOS app and API<br>iOS app<br>Browser extension<br>Mobile app and API<br>Browser extension<br>Browser extension |
 | **2025** | **WiFi Guardian** – December | Web app, PWA |
 | **2023 – 2024** | Joined GitHub in December 2023. Work from this period is not hosted on this account. | |
 
@@ -201,6 +248,7 @@ Prototype of an installable dashboard for reviewing home Wi-Fi security, with AI
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=f7df1e)
 ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178c6)
+![Swift](https://img.shields.io/badge/Swift-161b22?style=flat-square&logo=swift&logoColor=f05138)
 ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=4b8bbe)
 ![Dart](https://img.shields.io/badge/Dart-161b22?style=flat-square&logo=dart&logoColor=40c4ff)
 ![HTML5](https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=e34f26)
@@ -219,6 +267,7 @@ Prototype of an installable dashboard for reviewing home Wi-Fi security, with AI
 
 **Mobile**
 
+![iOS](https://img.shields.io/badge/iOS_SwiftUI-161b22?style=flat-square&logo=apple&logoColor=e6edf3)
 ![Flutter](https://img.shields.io/badge/Flutter-161b22?style=flat-square&logo=flutter&logoColor=54c5f8)
 ![Capacitor](https://img.shields.io/badge/Capacitor-161b22?style=flat-square&logo=capacitor&logoColor=53b9ff)
 ![Android](https://img.shields.io/badge/Android-161b22?style=flat-square&logo=android&logoColor=3ddc84)
@@ -226,6 +275,8 @@ Prototype of an installable dashboard for reviewing home Wi-Fi security, with AI
 **Back end, data and AI**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=2bbc8a)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL_PostGIS-161b22?style=flat-square&logo=postgresql&logoColor=6c9bd2)
+![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ed)
 ![Firebase](https://img.shields.io/badge/Firebase-161b22?style=flat-square&logo=firebase&logoColor=ffca28)
 ![Supabase](https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=3ecf8e)
 ![Gemini API](https://img.shields.io/badge/Gemini_API-161b22?style=flat-square&logo=googlegemini&logoColor=8e9cf5)
