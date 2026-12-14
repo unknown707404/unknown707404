@@ -6,7 +6,7 @@ Security-focused developer. I assess and fix live payment systems, run the serve
 
 ## Security, admin and data work
 
-In 2026 I did a placement in the IT department of a multi-campus college, doing security assessment and remediation alongside server and database admin, with admin access to production:
+I did a placement in an IT department, doing security assessment and remediation alongside server and database admin, with admin access to production:
 
 - **PCI DSS v4.0.1:** manual secure code review of four ColdFusion apps for the quarterly assessment, tracing untrusted input to the database, with CVSS and CWE on every finding.
 - **Payment app security:** full white-box review (18 files), wrote the findings register and fix plan, then remediated in production: removed debug hooks exposing merchant keys, hardened the error handler, secured session cookies, stopped log injection.
