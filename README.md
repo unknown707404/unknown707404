@@ -1,6 +1,6 @@
 <img src="assets/header.svg" width="100%" alt="Terminal: whoami 0mr.ix. Focus: appsec, PCI DSS code review, servers and databases.">
 
-Security-focused developer. I assess and fix live payment systems, run the servers and databases behind them, and build my own security tools. Six years in, open to AppSec, infosec and SOC roles.
+Security-focused developer. I assess and fix live payment systems, run the servers and databases behind them, and build my own security tools. Open to AppSec, infosec and SOC roles.
 
 <img src="assets/divider.svg" width="100%" alt="">
 
