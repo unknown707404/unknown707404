@@ -6,14 +6,14 @@ Security-focused developer. I assess and fix live payment systems, run the serve
 
 ## Admin, data and security work
 
-In 2026 I did a placement in the IT department of a multi-campus college, with admin access to the production systems. What I did there:
+In 2026 I did a placement in the IT department of a multi-campus college, with admin access to production:
 
-- Ran the Linux servers behind the student management system and fixed production outages. One was Tomcat running out of file descriptors, one was a hung HTTPS connector, and one kept coming back until I traced it to the VM's dynamic memory starving the Java heap.
-- Looked after the live MySQL database: 30+ record correction cases, always backup first, change, verify, then a written report with a rollback step.
-- Moved the databases of all five campuses (about 350 GB) into one source for the new system: export, transform, consolidate, import, reconcile, hand over.
-- Took part in the quarterly PCI DSS v4.0.1 assessment. Manual code review of four ColdFusion apps, tracing untrusted input to the database, with CVSS and CWE on every finding.
-- Did a full white-box review of the payment app (18 source files), wrote the findings register and the fix plan, then fixed things in production: removed debug hooks that exposed merchant keys, hardened the error handler, secured session cookies, stopped log injection.
-- Built a tool that pulls marks from the system's API and fills the official outcome-attainment Excel workbooks automatically, one per subject. It used to be done by hand. Python first, then rebuilt in ColdFusion with a login, run history and scheduling.
+- **Servers:** ran the Linux and Tomcat servers behind the student management system and fixed outages, including one traced to the VM's dynamic memory starving the Java heap.
+- **Database:** 30+ record corrections on live MySQL, each with a backup, verification and a rollback plan.
+- **Migration:** consolidated five campus databases (about 350 GB) into one source for the new system.
+- **PCI DSS v4.0.1:** manual code review of four ColdFusion apps for the quarterly assessment, with CVSS and CWE on every finding.
+- **Payment app:** full white-box review (18 files), then fixed it in production: exposed merchant keys, error handling, session cookies, log injection.
+- **Automation:** built a tool that fills the outcome-attainment Excel workbooks from the system's API, replacing manual work.
 
 <img src="assets/divider.svg" width="100%" alt="">
 
