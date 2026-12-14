@@ -4,15 +4,15 @@ Security-focused developer. I assess and fix live payment systems, run the serve
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-## Admin, data and security work
+## Security, admin and data work
 
-In 2026 I did a placement in the IT department of a multi-campus college, with admin access to production:
+In 2026 I did a placement in the IT department of a multi-campus college, doing security assessment and remediation alongside server and database admin, with admin access to production:
 
+- **PCI DSS v4.0.1:** manual secure code review of four ColdFusion apps for the quarterly assessment, tracing untrusted input to the database, with CVSS and CWE on every finding.
+- **Payment app security:** full white-box review (18 files), wrote the findings register and fix plan, then remediated in production: removed debug hooks exposing merchant keys, hardened the error handler, secured session cookies, stopped log injection.
 - **Servers:** ran the Linux and Tomcat servers behind the student management system and fixed outages, including one traced to the VM's dynamic memory starving the Java heap.
 - **Database:** 30+ record corrections on live MySQL, each with a backup, verification and a rollback plan.
 - **Migration:** consolidated five campus databases (about 350 GB) into one source for the new system.
-- **PCI DSS v4.0.1:** manual code review of four ColdFusion apps for the quarterly assessment, with CVSS and CWE on every finding.
-- **Payment app:** full white-box review (18 files), then fixed it in production: exposed merchant keys, error handling, session cookies, log injection.
 - **Automation:** built a tool that fills the outcome-attainment Excel workbooks from the system's API, replacing manual work.
 
 <img src="assets/divider.svg" width="100%" alt="">
