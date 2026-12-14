@@ -6,7 +6,7 @@ Security-focused developer. I assess and fix live payment systems, run the serve
 
 ## Admin, data and security work
 
-In 2026 I spent a six-month placement in the IT department of a multi-campus college, with admin access to the production systems. What I did there:
+In 2026 I spent a nine-month placement in the IT department of a multi-campus college, with admin access to the production systems. What I did there:
 
 - Ran the Linux servers behind the student management system and fixed production outages. One was Tomcat running out of file descriptors, one was a hung HTTPS connector, and one kept coming back until I traced it to the VM's dynamic memory starving the Java heap.
 - Looked after the live MySQL database: 30+ record correction cases, always backup first, change, verify, then a written report with a rollback step.
