@@ -12,7 +12,7 @@ I did a placement in an IT department, doing security assessment and remediation
 - **Payment app security:** full white-box review (18 files), wrote the findings register and fix plan, then remediated in production: removed debug hooks exposing merchant keys, hardened the error handler, secured session cookies, stopped log injection.
 - **Servers:** ran the Linux and Tomcat servers behind the student management system and fixed outages, including one traced to the VM's dynamic memory starving the Java heap.
 - **Database:** 30+ record corrections on live MySQL, each with a backup, verification and a rollback plan.
-- **Migration:** consolidated five campus databases (about 350 GB) into one source for the new system.
+- **Migration:** consolidated five campus databases into one source for the new system.
 - **Automation:** built a tool that fills the outcome-attainment Excel workbooks from the system's API, replacing manual work.
 
 <img src="assets/divider.svg" width="100%" alt="">
